@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>YouTube Fun Feeds</title>
+  </head>
+  <body>
+    <outline title="YT Fun" text="YT Fun" category="fun">
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCQJWtTnAHhEG5w4uN0udnUQ" title="Prime Video" text="Prime Video" htmlUrl="https://www.youtube.com/channel/UCQJWtTnAHhEG5w4uN0udnUQ"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCLyYEq4ODlw3OD9qhGqwimw" title="Rotten Tomatoes Indie" text="Rotten Tomatoes Indie" htmlUrl="https://www.youtube.com/channel/UCLyYEq4ODlw3OD9qhGqwimw"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCl0Pjeqlj9Ort2LVqP_2Ilw" title="ImprovBroadway" text="ImprovBroadway" htmlUrl="https://www.youtube.com/channel/UCl0Pjeqlj9Ort2LVqP_2Ilw"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC4ntDKec9wWABQjKeWgryjQ" title="Arthouse Traffic" text="Arthouse Traffic" htmlUrl="https://www.youtube.com/channel/UC4ntDKec9wWABQjKeWgryjQ"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCfDoPEgiYTMmraXj8HS7s4g" title="Kevin Smith" text="Kevin Smith" htmlUrl="https://www.youtube.com/channel/UCfDoPEgiYTMmraXj8HS7s4g"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCzcRQ3vRNr6fJ1A9rqFn7QA" title="ONE Media" text="ONE Media" htmlUrl="https://www.youtube.com/channel/UCzcRQ3vRNr6fJ1A9rqFn7QA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCOan0aqy1BjzFfCL8sXHmcA" title="JoBlo Behind-the-Scenes + Bloopers" text="JoBlo Behind-the-Scenes + Bloopers" htmlUrl="https://www.youtube.com/channel/UCOan0aqy1BjzFfCL8sXHmcA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC6y_DbpezOinlzHv8O092zw" title="DC Rainmaker" text="DC Rainmaker" htmlUrl="https://www.youtube.com/channel/UC6y_DbpezOinlzHv8O092zw"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCWOA1ZGywLbqmigxE4Qlvuw" title="Netflix" text="Netflix" htmlUrl="https://www.youtube.com/channel/UCWOA1ZGywLbqmigxE4Qlvuw"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCsXVk37bltHxD1rDPwtNM8Q" title="Kurzgesagt – In a Nutshell" text="Kurzgesagt – In a Nutshell" htmlUrl="https://www.youtube.com/channel/UCsXVk37bltHxD1rDPwtNM8Q"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCTMt7iMWa7jy0fNXIktwyLA" title="Omeleto" text="Omeleto" htmlUrl="https://www.youtube.com/channel/UCTMt7iMWa7jy0fNXIktwyLA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC_IRYSp4auq7hKLvziWVH6w" title="Pixar" text="Pixar" htmlUrl="https://www.youtube.com/channel/UC_IRYSp4auq7hKLvziWVH6w"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC7MgijK9WL_EqCo1juUERwg" title="Don't Tell Comedy" text="Don't Tell Comedy" htmlUrl="https://www.youtube.com/channel/UC7MgijK9WL_EqCo1juUERwg"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCE5mQnNl8Q4H2qcv4ikaXeA" title="Hulu" text="Hulu" htmlUrl="https://www.youtube.com/channel/UCE5mQnNl8Q4H2qcv4ikaXeA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCx-KWLTKlB83hDI6UKECtJQ" title="HBO Max" text="HBO Max" htmlUrl="https://www.youtube.com/channel/UCx-KWLTKlB83hDI6UKECtJQ"/>
+    </outline>
+  </body>
+</opml>

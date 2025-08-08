@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>YouTube Tech Feeds</title>
+  </head>
+  <body>
+    <outline title="YT Tech" text="YT Tech" category="tech">
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC4Snw5yrSDMXys31I18U3gg" title="DevOps Journey" text="DevOps Journey" htmlUrl="https://www.youtube.com/channel/UC4Snw5yrSDMXys31I18U3gg"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCaFGDBmGK_jw66u3av2Ysjw" title="MacRumors" text="MacRumors" htmlUrl="https://www.youtube.com/channel/UCaFGDBmGK_jw66u3av2Ysjw"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCf4tsZfSZlBx2QusJg3HJew" title="Marco Codes" text="Marco Codes" htmlUrl="https://www.youtube.com/channel/UCf4tsZfSZlBx2QusJg3HJew"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCdngmbVKX1Tgre699-XLlUA" title="TechWorld with Nana" text="TechWorld with Nana" htmlUrl="https://www.youtube.com/channel/UCdngmbVKX1Tgre699-XLlUA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCZgt6AzoyjslHTC9dz0UoTw" title="ByteByteGo" text="ByteByteGo" htmlUrl="https://www.youtube.com/channel/UCZgt6AzoyjslHTC9dz0UoTw"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC-AAawnm0mmkcawB-2VmgyA" title="1Password" text="1Password" htmlUrl="https://www.youtube.com/channel/UC-AAawnm0mmkcawB-2VmgyA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC4w1YQAJMWOz4qtxinq55LQ" title="Level1Techs" text="Level1Techs" htmlUrl="https://www.youtube.com/channel/UC4w1YQAJMWOz4qtxinq55LQ"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCPIdAOR2dHuUGzADe7f3vnA" title="Marco Peluso" text="Marco Peluso" htmlUrl="https://www.youtube.com/channel/UCPIdAOR2dHuUGzADe7f3vnA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC1nm4hW-lhPuk0MRQIyKXRA" title="Excalidraw" text="Excalidraw" htmlUrl="https://www.youtube.com/channel/UC1nm4hW-lhPuk0MRQIyKXRA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCOh4pOp_QdmIO5zzZqUR3Iw" title="DevOps.Events" text="DevOps.Events" htmlUrl="https://www.youtube.com/channel/UCOh4pOp_QdmIO5zzZqUR3Iw"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC-AdvAxaagE9W2f0webyNUQ" title="HashiCorp" text="HashiCorp" htmlUrl="https://www.youtube.com/channel/UC-AdvAxaagE9W2f0webyNUQ"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCiHVTkJtWSdc9N3h0nUGWLg" title="n8n" text="n8n" htmlUrl="https://www.youtube.com/channel/UCiHVTkJtWSdc9N3h0nUGWLg"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCWQaM7SpSECp9FELz-cHzuQ" title="Dreams of Code" text="Dreams of Code" htmlUrl="https://www.youtube.com/channel/UCWQaM7SpSECp9FELz-cHzuQ"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCnrgOD6G0y0_rcubQuICpTQ" title="InfluxData" text="InfluxData" htmlUrl="https://www.youtube.com/channel/UCnrgOD6G0y0_rcubQuICpTQ"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCIfWp0bZie8O1hxQyM3uF-A" title="Synadia" text="Synadia" htmlUrl="https://www.youtube.com/channel/UCIfWp0bZie8O1hxQyM3uF-A"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA" title="Fireship" text="Fireship" htmlUrl="https://www.youtube.com/channel/UCsBjURrPoezykLs9EqgamOA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC76AVf2JkrwjxNKMuPpscHQ" title="Docker" text="Docker" htmlUrl="https://www.youtube.com/channel/UC76AVf2JkrwjxNKMuPpscHQ"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCmTK4CrCaDXpuZ-Evl5-b5Q" title="Confluent Developer" text="Confluent Developer" htmlUrl="https://www.youtube.com/channel/UCmTK4CrCaDXpuZ-Evl5-b5Q"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCYCwgQAMm9sTJv0rgwQLCxw" title="Grafana" text="Grafana" htmlUrl="https://www.youtube.com/channel/UCYCwgQAMm9sTJv0rgwQLCxw"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC8butISFwT-Wl7EV0hUK0BQ" title="freeCodeCamp.org" text="freeCodeCamp.org" htmlUrl="https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC0m81bQuthaQZmFbXEY9QSw" title="AICodeKing" text="AICodeKing" htmlUrl="https://www.youtube.com/channel/UC0m81bQuthaQZmFbXEY9QSw"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCYeiozh-4QwuC1sjgCmB92w" title="DevOps Toolbox" text="DevOps Toolbox" htmlUrl="https://www.youtube.com/channel/UCYeiozh-4QwuC1sjgCmB92w"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCWZwfV3ICOt3uEPpW6hYK4g" title="AI Foundations" text="AI Foundations" htmlUrl="https://www.youtube.com/channel/UCWZwfV3ICOt3uEPpW6hYK4g"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC2ZOrOg9LLrRqQl86SAPDnA" title="HashiCorp User Group Kyiv" text="HashiCorp User Group Kyiv" htmlUrl="https://www.youtube.com/channel/UC2ZOrOg9LLrRqQl86SAPDnA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCi7eZm4CkFiLEZ4tF4Er4lA" title="Proper Honest Tech" text="Proper Honest Tech" htmlUrl="https://www.youtube.com/channel/UCi7eZm4CkFiLEZ4tF4Er4lA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCvTIgk77GZg7hEs6dNIGs7A" title="Cloud Posse" text="Cloud Posse" htmlUrl="https://www.youtube.com/channel/UCvTIgk77GZg7hEs6dNIGs7A"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC1XLb_DoX2eNWGKjkh2epwA" title="DevOps Shack" text="DevOps Shack" htmlUrl="https://www.youtube.com/channel/UC1XLb_DoX2eNWGKjkh2epwA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC3kf-QFT6FZzDk9JsPg8Svg" title="Hello Interview - SWE Interview Preparation" text="Hello Interview - SWE Interview Preparation" htmlUrl="https://www.youtube.com/channel/UC3kf-QFT6FZzDk9JsPg8Svg"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCnMGQ8QHMAnVIsI3xJrihhg" title="GitLab" text="GitLab" htmlUrl="https://www.youtube.com/channel/UCnMGQ8QHMAnVIsI3xJrihhg"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCt0rkxA14IdAx40dZ_R8G3w" title="HAProxy Technologies" text="HAProxy Technologies" htmlUrl="https://www.youtube.com/channel/UCt0rkxA14IdAx40dZ_R8G3w"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCPbOQ7MCkVzSW8cKa7DZ_bw" title="AWS на русском" text="AWS на русском" htmlUrl="https://www.youtube.com/channel/UCPbOQ7MCkVzSW8cKa7DZ_bw"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCVb0IrXyUIL6GT7TDdzV96w" title="Power DevOps" text="Power DevOps" htmlUrl="https://www.youtube.com/channel/UCVb0IrXyUIL6GT7TDdzV96w"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCPPIjmkbaopLMucC2fMs4fg" title="Tech With Otabek" text="Tech With Otabek" htmlUrl="https://www.youtube.com/channel/UCPPIjmkbaopLMucC2fMs4fg"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC3QIolTSR29ba4_u15vtEUQ" title="Cloudflare Developers" text="Cloudflare Developers" htmlUrl="https://www.youtube.com/channel/UC3QIolTSR29ba4_u15vtEUQ"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCs5Y5_7XK8HLDX0SLNwkd3w" title="Visual Studio Code" text="Visual Studio Code" htmlUrl="https://www.youtube.com/channel/UCs5Y5_7XK8HLDX0SLNwkd3w"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCZGGwqjk5jfO4vN1SOCJ2ew" title="Digital Cloud Training" text="Digital Cloud Training" htmlUrl="https://www.youtube.com/channel/UCZGGwqjk5jfO4vN1SOCJ2ew"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCdBK94H6oZT2Q7l0-b0xmMg" title="ShortCircuit" text="ShortCircuit" htmlUrl="https://www.youtube.com/channel/UCdBK94H6oZT2Q7l0-b0xmMg"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC6-EGajbNF0DPD9AJ8oQC1A" title="Matt Maher" text="Matt Maher" htmlUrl="https://www.youtube.com/channel/UC6-EGajbNF0DPD9AJ8oQC1A"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCyb38ARmbRdMlVEVXDBD4xw" title="Run it Bare" text="Run it Bare" htmlUrl="https://www.youtube.com/channel/UCyb38ARmbRdMlVEVXDBD4xw"/>
+    </outline>
+  </body>
+</opml>

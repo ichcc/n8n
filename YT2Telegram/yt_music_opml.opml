@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>YouTube Music Feeds</title>
+  </head>
+  <body>
+    <outline title="YT Music" text="YT Music" category="music">
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCItFLm69UtzH5FYCnHJfAHg" title="LITTLE BIG BEAT STUDIOS" text="LITTLE BIG BEAT STUDIOS" htmlUrl="https://www.youtube.com/channel/UCItFLm69UtzH5FYCnHJfAHg"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCZwliBzmM6Yx8Z6aEd_--yA" title="A=tonal official channel" text="A=tonal official channel" htmlUrl="https://www.youtube.com/channel/UCZwliBzmM6Yx8Z6aEd_--yA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UClPmyesnnR51QsVRrIQl_nA" title="iMUSIC HARMONY" text="iMUSIC HARMONY" htmlUrl="https://www.youtube.com/channel/UClPmyesnnR51QsVRrIQl_nA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCSa-MrfLJ9epUEITf3xHgKg" title="Hard To Find Vinyls" text="Hard To Find Vinyls" htmlUrl="https://www.youtube.com/channel/UCSa-MrfLJ9epUEITf3xHgKg"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC3I2GFN_F8WudD_2jUZbojA" title="KEXP" text="KEXP" htmlUrl="https://www.youtube.com/channel/UC3I2GFN_F8WudD_2jUZbojA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCJOUfMEt3WhsYRytPhMzQLQ" title="HIDDEN TREASURES" text="HIDDEN TREASURES" htmlUrl="https://www.youtube.com/channel/UCJOUfMEt3WhsYRytPhMzQLQ"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCEDGYiAk2qmg63pamdGMHSQ" title="숲세권 라이브 (For:Rest LIVE)" text="숲세권 라이브 (For:Rest LIVE)" htmlUrl="https://www.youtube.com/channel/UCEDGYiAk2qmg63pamdGMHSQ"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC-smeLB9AnOTeypr1YyjJ3A" title="ARTE Concert" text="ARTE Concert" htmlUrl="https://www.youtube.com/channel/UC-smeLB9AnOTeypr1YyjJ3A"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC8fsoduB61Ept6T84mRxFog" title="The Moment" text="The Moment" htmlUrl="https://www.youtube.com/channel/UC8fsoduB61Ept6T84mRxFog"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCuKBb--0F0qT_deSpMLsFRA" title="Emmet Cohen" text="Emmet Cohen" htmlUrl="https://www.youtube.com/channel/UCuKBb--0F0qT_deSpMLsFRA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC4eYXhJI4-7wSWc8UNRwD4A" title="NPR Music" text="NPR Music" htmlUrl="https://www.youtube.com/channel/UC4eYXhJI4-7wSWc8UNRwD4A"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC07-2khKeYRiop5HVtKPlfg" title="Isaac Varzim" text="Isaac Varzim" htmlUrl="https://www.youtube.com/channel/UC07-2khKeYRiop5HVtKPlfg"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCPKT_csvP72boVX0XrMtagQ" title="Cercle" text="Cercle" htmlUrl="https://www.youtube.com/channel/UCPKT_csvP72boVX0XrMtagQ"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCHH_fkg_q8fu-AdEzIczzYQ" title="North Sea Jazz Archive" text="North Sea Jazz Archive" htmlUrl="https://www.youtube.com/channel/UCHH_fkg_q8fu-AdEzIczzYQ"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UClUghHElK6LMJrK1_xCWOPA" title="Montreux Jazz Festival" text="Montreux Jazz Festival" htmlUrl="https://www.youtube.com/channel/UClUghHElK6LMJrK1_xCWOPA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCOP9sd5zoT7yn_hyiaWiWkw" title="Jazz Alchemy Quartet" text="Jazz Alchemy Quartet" htmlUrl="https://www.youtube.com/channel/UCOP9sd5zoT7yn_hyiaWiWkw"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC8TZwtZ17WKFJSmwTZQpBTA" title="MAJ" text="MAJ" htmlUrl="https://www.youtube.com/channel/UC8TZwtZ17WKFJSmwTZQpBTA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCHrsIRzOIxvBpWw7B9YT1yg" title="jazz re:freshed" text="jazz re:freshed" htmlUrl="https://www.youtube.com/channel/UCHrsIRzOIxvBpWw7B9YT1yg"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCtSYkZGP9nkvXPMQgjeEIow" title="Yoyaku Record Store" text="Yoyaku Record Store" htmlUrl="https://www.youtube.com/channel/UCtSYkZGP9nkvXPMQgjeEIow"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCNxVOlum6XpdCxNH7gtZXEA" title="Mild Mambo Club" text="Mild Mambo Club" htmlUrl="https://www.youtube.com/channel/UCNxVOlum6XpdCxNH7gtZXEA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCGBpxWJr9FNOcFYA5GkKrMg" title="Boiler Room" text="Boiler Room" htmlUrl="https://www.youtube.com/channel/UCGBpxWJr9FNOcFYA5GkKrMg"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCZtDUmC3W7j25XHZWFT_XgQ" title="BBC Music" text="BBC Music" htmlUrl="https://www.youtube.com/channel/UCZtDUmC3W7j25XHZWFT_XgQ"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC6zqgjyGaf_b6nd3rqR7MUA" title="Alfa Mist" text="Alfa Mist" htmlUrl="https://www.youtube.com/channel/UC6zqgjyGaf_b6nd3rqR7MUA"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCxNkqQiiMShcaRZR3aM6eaw" title="אקווריום - הופעות במפעל הפיס" text="אקווריום - הופעות במפעל הפיס" htmlUrl="https://www.youtube.com/channel/UCxNkqQiiMShcaRZR3aM6eaw"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCNiyS8zr2RIddszLwtoyUow" title="King Gizzard And The Lizard Wizard" text="King Gizzard And The Lizard Wizard" htmlUrl="https://www.youtube.com/channel/UCNiyS8zr2RIddszLwtoyUow"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCKKezBu7Y4onrE3E-xaVpfw" title="Humano Studios" text="Humano Studios" htmlUrl="https://www.youtube.com/channel/UCKKezBu7Y4onrE3E-xaVpfw"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCBHhdnYxvu94yefpeZABY9g" title="Dream Theater" text="Dream Theater" htmlUrl="https://www.youtube.com/channel/UCBHhdnYxvu94yefpeZABY9g"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCVrHPTMJa5nrAgSjABI7Iew" title="INCredible COFFEE" text="INCredible COFFEE" htmlUrl="https://www.youtube.com/channel/UCVrHPTMJa5nrAgSjABI7Iew"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCU51UHYfU2VEr0QTGw1X6zg" title="GenerAsian Radio" text="GenerAsian Radio" htmlUrl="https://www.youtube.com/channel/UCU51UHYfU2VEr0QTGw1X6zg"/>
+      <outline type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCmBvJ9D5PVj3vjbBO2O4PCg" title="Polar Music Prize" text="Polar Music Prize" htmlUrl="https://www.youtube.com/channel/UCmBvJ9D5PVj3vjbBO2O4PCg"/>
+    </outline>
+  </body>
+</opml>
